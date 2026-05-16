@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Kelompok - Sign up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            Project <span>Kelompok</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="home.html" id="homeLink">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="help.html">Help</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <button class="btn-signin">Sign In</button>
+            <button class="btn-signout">Sign out</button>
+        </div>
+    </nav>
+
+   <main class="main-container">
+    <div class="form-box">
+        
+        <div class="tab-navigation">
+            <div class="tab-item active" id="tab-1-nav">Login ID</div>
+            <div class="tab-item" id="tab-2-nav">Data Mahasiswa</div>
+
+            <div class="tab-indicator"></div>
+        </div>
+        <div id="step-1" class="form-step">
+            <div class="sso-header">
+                <div class="its-brand">
+                    <span class="logo-text-its">ITS</span> 
+                    <span class="sub-text-its">Institut Teknologi<br>Sepuluh Nopember</span>
+                </div>
+                <div class="myits-brand">
+                    <span class="myits-text">myITS</span>
+                    <span class="sso-text">single sign-on</span>
+                </div>
+            </div>
+            
+            <form id="form-step-1">
+                <div class="input-group">
+                    <input type="text" id="myits-id" placeholder="myITS ID" required>
+                </div>
+                <button type="button" id="btn-next" class="btn-next">Next</button>
+            </form>
+
+            <div class="sso-footer">
+                <a href="#" class="forgot-link">Forgot password?</a>
+                <a href="#" class="lang-link">EN</a>
+            </div>
+        </div>
+
+        <div id="step-2" class="form-step hidden">
+            <h1>Data Mahasiswa</h1>
+            <form id="signupForm">
+                <input type="text" id="nama" placeholder="Nama Lengkap" required>
+                <input type="text" id="nim" placeholder="NIM" required>
+                <input type="text" id="ttl" placeholder="Tempat, Tanggal Lahir (TTL)" required>
+                <input type="text" id="kelas" placeholder="Kelas" required>
+                
+                <button type="submit" class="btn-register">Register</button>
+            </form>
+            <p class="back-link"><a href="#" id="btn-back">← Kembali</a></p>
+        </div>
+
+        <div id="result" class="hidden"></div>
+    </div>
+</main>
+
+    <script src="script.js"></script>
+</body>
+</html>
